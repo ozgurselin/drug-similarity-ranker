@@ -15,6 +15,13 @@ drugs sharing a mechanism of action are pulled together and everything else
 is pushed apart. The mechanism labels are used only during training; at query
 time the model sees features alone.
 
+## Result
+![Imatinib and its five nearest neighbours](docs/imatinib_structures.png)
+
+*Structural similarity to imatinib ranges from 0.18 to 0.64 across these five
+drugs, while learned similarity stays at 0.95 to 0.96. All five are Bcr-Abl
+kinase inhibitors.*
+
 ## Install
 
 ```bash
