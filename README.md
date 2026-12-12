@@ -3,12 +3,17 @@
 Rank existing drugs by similarity to a query drug, in a space learned from
 public molecular and target features.
 
-## What this is, and what it is not
+## What it does
 
-**This is exploratory hypothesis generation.** It ranks similarity of molecular
-structure and known protein targets. It says nothing about what any drug
-treats, whether it is safe, or whether any pairing has clinical meaning. It is
-not medical advice and must not be used to make treatment decisions.
+Given a drug name, it returns the drugs most similar to it in a learned
+128-dimensional space, built from 2,048-bit Morgan fingerprints and 388
+protein-target columns for 3,911 drugs in the Broad Institute's Drug
+Repurposing Hub.
+
+A small PyTorch network is trained with a supervised contrastive loss, so
+drugs sharing a mechanism of action are pulled together and everything else
+is pushed apart. The mechanism labels are used only during training; at query
+time the model sees features alone.
 
 ## Install
 
