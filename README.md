@@ -148,3 +148,9 @@ notebooks/           the full training pipeline
 docs/                figures used in this README
 ```
 
+## Licence
+
+Code: MIT. Data and derived artifacts: see the Drug Repurposing Hub restriction
+above.
+
+Selin Ozgur PhD, December 2026
