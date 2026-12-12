@@ -1,0 +1,8 @@
+numpy
+pandas
+
+# optional: only needed for --smiles queries and --figures
+# torch
+# rdkit
+# matplotlib
+# scikit-learn
