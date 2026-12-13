@@ -1,7 +1,6 @@
 # Drug Similarity Ranker
 
-Rank existing drugs by similarity to a query drug, in a space learned from
-public molecular and target features.
+Rank existing drugs by similarity to a query drug using Morgan fingerprints derived from SMILES information and target gene information. 
 
 ## What it does
 
